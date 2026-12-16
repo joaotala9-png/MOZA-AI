@@ -19,7 +19,7 @@ MODEL_MAP = {
     "Raciocinio profundo": "gemini-2.5-pro",
     "Deep Think": "gemini-2.5-pro",
 }
-DEFAULT_MODEL = "gemini-2.5-flash"
+DEFAULT_MODEL = "gemini-3.5-flash-lite"
 
 # Instruções extras de comportamento quando uma ferramenta do menu está ativa
 TOOL_INSTRUCTIONS = {
