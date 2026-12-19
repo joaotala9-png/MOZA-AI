@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Gemini AI Interface</title>
+  <title>MOZA-AI</title>
 
   <!-- Ícones do Google Material Symbols -->
   <link rel="stylesheet"
@@ -617,7 +617,7 @@
   <!-- ÁREA PRINCIPAL DE MENSAGENS -->
   <main id="chatScrollArea">
     <div class="welcome-screen" id="welcomeScreen">
-      <h1 class="welcome-title">Olá, Criador</h1>
+      <h1 class="welcome-title">Olá</h1>
       <p class="welcome-subtitle">Como posso ajudar você hoje?</p>
     </div>
 
@@ -699,6 +699,23 @@
           </div>
         </button>
 
+        <button class="menu-item" onclick="triggerTool('Criar prompt')">
+        <span class=" material-symbols-rounded" style="color: #f88e04;">App</span>
+          <div class="menu-item-info">
+            <span class="menu-item-title">Criar prompt</span>
+            <span class="menu-item-desc">Criar prompt apartir de formulario</span>
+          </div>
+          <div></div>
+        </button>
+
+         <button class="menu-item" onclick="triggerTool('Criar prompt')">
+        <span class=" material-symbols-rounded" style="color: #2df804;">Site</span>
+          <div class="menu-item-info">
+            <span class="menu-item-title">Criar prompt</span>
+            <span class="menu-item-desc">Criar prompt apartir de formulario</span>
+          </div>
+        </button>
+
         <button class="menu-item" onclick="document.getElementById('bgUploadInput').click()">
           <span class="material-symbols-rounded" style="color: #81c995;">wallpaper</span>
           <div class="menu-item-info">
@@ -739,7 +756,7 @@
     </div>
 
     <div class="disclaimer">
-      O Gemini pode cometer erros, por isso verifique as respostas.
+      O MOZA pode cometer erros, por isso verifique as respostas.
     </div>
   </footer>
 

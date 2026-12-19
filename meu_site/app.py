@@ -7,19 +7,19 @@ from google.genai import types
 app = Flask(__name__)
 
 # Limites de segurança para evitar abuso de tokens/memória
-MAX_PROMPT_CHARS = 8000
+MAX_PROMPT_CHARS = 2000
 MAX_HISTORY_MESSAGES = 20
 
 # Mapeamento dos nomes exibidos no frontend para os modelos reais da API Gemini
 MODEL_MAP = {
-    "Gemini 3.8 flash": "gemini-3.5-flash-lite",
-    "Gemini 3.8 Flash": "gemini-2.5-flash",
-    "API oopen source": "gemini-2.5-flash",
-    "API open source": "gemini-2.5-flash",
-    "Raciocinio profundo": "gemini-2.5-pro",
-    "Deep Think": "gemini-2.5-pro",
+    "Gemini 3.8 flash": "Gemini-3.5-flash-lite",
+    "Gemini 3.8 Flash": "Gemini-2.5-flash",
+    "API oopen source": "Gemini-2.5-flash",
+    "API open source": "Gemini-2.5-flash",
+    "Raciocinio profundo": "Gemini-2.5-pro",
+    "Deep Think": "Gemini-2.5-pro",
 }
-DEFAULT_MODEL = "gemini-3.5-flash-lite"
+DEFAULT_MODEL = "Gemini-3.5-flash-lite"
 
 # Instruções extras de comportamento quando uma ferramenta do menu está ativa
 TOOL_INSTRUCTIONS = {
