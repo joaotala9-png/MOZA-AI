@@ -2,5 +2,4 @@ flask
 gunicorn
 google-genai
 google
-os
 pip
