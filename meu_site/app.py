@@ -12,8 +12,8 @@ MAX_HISTORY_MESSAGES = 20
 
 # Mapeamento dos nomes exibidos no frontend para os modelos reais da API Gemini
 MODEL_MAP = {
-    "Gemini 3.8 flash": "Gemini-3.5-flash-lite",
-    "Gemini 3.8 Flash": "Gemini-2.5-flash",
+    "Gemini 3.8-flash": "Gemini-3.5-flash-lite",
+    "Gemini 3.8-flash": "Gemini-2.5-flash",
     "API oopen source": "Gemini-2.5-flash",
     "API open source": "Gemini-2.5-flash",
     "Raciocinio profundo": "Gemini-2.5-pro",
