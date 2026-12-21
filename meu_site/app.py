@@ -12,14 +12,12 @@ MAX_HISTORY_MESSAGES = 20
 
 # Mapeamento dos nomes exibidos no frontend para os modelos reais da API Gemini
 MODEL_MAP = {
-    "Gemini 3.8-flash": "gemini-helium",
-    "Gemini 3.8-flash": "gemini-helium",
+    "Gemini 3.8-flash": "gemini-3.5-flash-lite",
     "API oopen source": "Gemini-2.5-flash",
-    "API open source": "Gemini-2.5-flash",
     "Raciocinio profundo": "Gemini-2.5-pro",
     "Deep Think": "Gemini-2.5-pro",
 }
-DEFAULT_MODEL = "Gemini-3.5-flash-lite"
+DEFAULT_MODEL = "gemini-3.5-flash-lite"
 
 # Instruções extras de comportamento quando uma ferramenta do menu está ativa
 TOOL_INSTRUCTIONS = {
